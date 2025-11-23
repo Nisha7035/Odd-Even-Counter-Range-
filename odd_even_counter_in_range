@@ -1,0 +1,30 @@
+                  # Even-Odd Counter In A Range
+print("🔢 even odd counter ")
+# step-1: user input for range
+
+start = int(input("enter the start of  range "))
+end = int(input("enter the end  of range "))
+
+#initilizing counters
+even_count = 0
+odd_count = 0
+
+# step-2: loop through range
+for number in range (start,end+1):
+    if number % 2 == 0:
+        even_count +=1
+    else:
+        odd_count +=1
+
+#step-3: outputs count
+print(f"\ntotal even number :{even_count}")
+print(f"\ntotal odd number:{odd_count}")
+
+# step-4: (bonus) show percentage
+total_number = even_count + odd_count
+even_percentage = (even_count / total_number)*100
+odd_percentage = (odd_count / total_number) *100
+
+print(f"\neven percentage:{even_percentage:.2f}% ")
+print(f"\nodd percentage:{odd_percentage:.2f}%")
+ 
